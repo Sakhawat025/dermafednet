@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Streamlit / IDE / OS
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model weights (large). For Hugging Face Spaces, REMOVE these lines and track
+# the file with Git LFS instead:  git lfs track "weights/*.pt"
+weights/*.pt
+weights/*.pth
+weights/*.bin
+final_model.pt
+
+# Generated reports
+dermafednet_summary*.txt
